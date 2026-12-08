@@ -1,0 +1,17 @@
+# Python, environments, editors and temporary files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+*.log
+*.tmp
+
+# External material and its derived data remain local only.
+/mechanical/assets/original/
+/docs/references/
+/docs/local/
+
+# Reproducible local CAD outputs.
+/mechanical/assets/standardized/
+/mechanical/generated/
